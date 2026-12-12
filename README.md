@@ -1,5 +1,5 @@
 # shift-match-scheduler
-Sample utility and documentation repository for managing match fixtures, team rosters, and basic standings.
+A lightweight sample project for organizing match schedules, team rosters, and basic standings calculations.
 
 ## Overview
 This repository serves as a clean workspace for testing structured project documentation, issue tracking, and standard Git/GitHub workflows before local development in VS Code.
